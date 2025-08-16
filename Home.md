@@ -1,6 +1,6 @@
 Welcome to the busquidy_project_1 wiki!
 
-# Pasos de instalacion:
+# Pasos de instalacion
 
 * abrir 1 terminal:
 
